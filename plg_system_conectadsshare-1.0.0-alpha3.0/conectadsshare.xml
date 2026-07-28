@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+  <name>PLG_SYSTEM_CONECTADSSHARE</name>
+  <author>Equipo DATA - Desarrollo Social La Matanza</author>
+  <creationDate>2026-07</creationDate>
+  <copyright>Copyright (C) 2026</copyright>
+  <license>GNU General Public License version 2 or later</license>
+  <version>1.0.0-alpha3.0</version>
+  <description>PLG_SYSTEM_CONECTADSSHARE_XML_DESCRIPTION</description>
+  <namespace path="src">Circular\Plugin\System\Conectadsshare</namespace>
+  <files>
+    <folder plugin="conectadsshare">services</folder>
+    <folder>src</folder>
+  </files>
+  <media destination="plg_system_conectadsshare" folder="media">
+    <folder>js</folder>
+    <folder>css</folder>
+  </media>
+  <languages folder="language">
+    <language tag="es-ES">es-ES/plg_system_conectadsshare.ini</language>
+    <language tag="es-ES">es-ES/plg_system_conectadsshare.sys.ini</language>
+  </languages>
+</extension>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+  <name>MOD_CONECTADS</name>
+  <author>Equipo DATA - Desarrollo Social La Matanza</author>
+  <creationDate>2026-07</creationDate>
+  <copyright>Copyright (C) 2026</copyright>
+  <license>GNU General Public License version 2 or later</license>
+  <version>1.0.0-alpha3.0</version>
+  <description>MOD_CONECTADS_XML_DESCRIPTION</description>
+  <namespace path="src">Circular\Module\Conectads</namespace>
+  <files>
+    <folder module="mod_conectads">services</folder>
+    <folder>src</folder>
+    <folder>tmpl</folder>
+  </files>
+  <media destination="mod_conectads" folder="media">
+    <folder>css</folder>
+    <folder>js</folder>
+  </media>
+  <languages folder="language">
+    <language tag="es-ES">es-ES/mod_conectads.ini</language>
+    <language tag="es-ES">es-ES/mod_conectads.sys.ini</language>
+  </languages>
+  <config>
+    <fields name="params">
+      <fieldset name="basic">
+        <field name="poll_interval" type="number" label="Intervalo de actualización (segundos)" default="2" min="2" max="120" />
+        <field name="show_dropdown" type="radio" label="Mostrar resumen desplegable" default="1" class="btn-group btn-group-yesno">
+          <option value="1">JYES</option><option value="0">JNO</option>
+        </field>
+        <field name="button_text" type="text" label="Texto del botón" default="ConectaDS" />
+      </fieldset>
+    </fields>
+  </config>
+</extension>

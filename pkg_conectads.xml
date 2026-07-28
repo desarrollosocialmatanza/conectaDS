@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+  <name>PKG_CONECTADS</name>
+  <packagename>conectads</packagename>
+  <version>1.0.0-alpha3.0</version>
+  <creationDate>2026-07</creationDate>
+  <author>Equipo DATA - Desarrollo Social La Matanza</author>
+  <license>GNU General Public License version 2 or later</license>
+  <description>ConectaDS 1.0 Alpha 3: nuevo Workspace personal como centro de operaciones, manteniendo compatibilidad total.</description>
+  <scriptfile>script.php</scriptfile>
+  <files>
+    <file type="component" id="com_circularchat">com_conectads-1.0.0-alpha3.0.zip</file>
+    <file type="module" id="mod_conectads" client="site">mod_conectads-1.0.0-alpha3.0.zip</file>
+    <file type="plugin" id="conectadsshare" group="system">plg_system_conectadsshare-1.0.0-alpha3.0.zip</file>
+  </files>
+</extension>
