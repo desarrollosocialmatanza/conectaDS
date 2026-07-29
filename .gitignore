@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dependencies and build output
+vendor/
+node_modules/
+build/
+dist/
+
+# Generated packages and archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+tmp/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Joomla local/runtime files that must not enter the repository
+configuration.php
+cache/
+administrator/cache/
+logs/
+tmp/
