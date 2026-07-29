@@ -1,15 +1,45 @@
 {
   "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
   "name": "com_circularchat",
-  "version": "1.0.0-alpha3.1a",
+  "version": "1.0.0-alpha3.1.2a",
   "description": "Recursos del componente ConectaDS",
   "license": "GPL-2.0-or-later",
   "assets": [
     {
+      "name": "com_circularchat.workspace.variables",
+      "type": "style",
+      "uri": "com_circularchat/variables.css",
+      "version": "1.0.0-alpha3.1.2a"
+    },
+    {
+      "name": "com_circularchat.workspace.components",
+      "type": "style",
+      "uri": "com_circularchat/components.css",
+      "version": "1.0.0-alpha3.1.2a"
+    },
+    {
+      "name": "com_circularchat.workspace.layout",
+      "type": "style",
+      "uri": "com_circularchat/layout.css",
+      "version": "1.0.0-alpha3.1.2a"
+    },
+    {
+      "name": "com_circularchat.workspace.widgets",
+      "type": "style",
+      "uri": "com_circularchat/widgets.css",
+      "version": "1.0.0-alpha3.1.2a"
+    },
+    {
       "name": "com_circularchat.workspace",
       "type": "style",
       "uri": "com_circularchat/workspace.css",
-      "version": "1.0.0-alpha3.1a"
+      "dependencies": [
+        "com_circularchat.workspace.variables",
+        "com_circularchat.workspace.components",
+        "com_circularchat.workspace.layout",
+        "com_circularchat.workspace.widgets"
+      ],
+      "version": "1.0.0-alpha3.1.2a"
     },
     {
       "name": "com_circularchat.chat",
@@ -57,7 +87,7 @@
       "attributes": {
         "defer": true
       },
-      "version": "1.0.0-alpha3.1a"
+      "version": "1.0.0-alpha3.1.2a"
     }
   ]
 }

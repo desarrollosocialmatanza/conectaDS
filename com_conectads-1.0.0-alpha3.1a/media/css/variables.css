@@ -1,0 +1,27 @@
+.cds-workspace {
+  --cds-primary: #275f55;
+  --cds-primary-dark: #1e4a42;
+  --cds-accent: #357a6e;
+  --cds-ink: #24332f;
+  --cds-muted: #6b7874;
+  --cds-line: #dfe7e4;
+  --cds-soft: #edf6f3;
+  --cds-bg: #f4f7f6;
+  --cds-surface: #ffffff;
+  --cds-danger: #b42318;
+  --cds-warning: #b54708;
+  --cds-success: #16794b;
+  --cds-info: #2563eb;
+  --cds-radius-sm: 11px;
+  --cds-radius-md: 16px;
+  --cds-radius-lg: 22px;
+  --cds-shadow-sm: 0 8px 24px rgba(25, 60, 52, .05);
+  --cds-shadow: 0 10px 30px rgba(25, 60, 52, .075);
+  --cds-space-1: 4px;
+  --cds-space-2: 8px;
+  --cds-space-3: 12px;
+  --cds-space-4: 16px;
+  --cds-space-5: 20px;
+  --cds-space-6: 24px;
+  --cds-transition: 180ms ease;
+}

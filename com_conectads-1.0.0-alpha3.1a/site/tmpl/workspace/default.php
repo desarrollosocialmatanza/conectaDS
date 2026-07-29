@@ -11,6 +11,7 @@ $today = new Date('now');
 $hour = (int) $today->format('G', true);
 $greeting = $hour < 12 ? 'Buenos días' : ($hour < 20 ? 'Buenas tardes' : 'Buenas noches');
 $name = trim((string) ($this->user->name ?: $this->user->username));
+$dateLabel = HTMLHelper::_('date', $today, 'l d \d\e F');
 $statusLabels = ['pending' => 'Pendiente', 'in_progress' => 'En proceso', 'completed' => 'Finalizada', 'cancelled' => 'Cancelada'];
 $priorityLabels = ['low' => 'Baja', 'normal' => 'Normal', 'high' => 'Alta', 'urgent' => 'Urgente'];
 ?>
@@ -49,6 +50,11 @@ $priorityLabels = ['low' => 'Baja', 'normal' => 'Normal', 'high' => 'Alta', 'urg
       <span class="cds-eyebrow">TU ESPACIO DE TRABAJO</span>
       <h1><?= htmlspecialchars($greeting . ', ' . $name, ENT_QUOTES, 'UTF-8') ?></h1>
       <p>Todo tu trabajo en un solo lugar.</p>
+      <div class="cds-welcome-context" aria-label="Resumen del día">
+        <span><?= htmlspecialchars(ucfirst($dateLabel), ENT_QUOTES, 'UTF-8') ?></span>
+        <span><strong><?= (int) $this->summary['tasks_today'] ?></strong> para hoy</span>
+        <span><strong><?= (int) $this->summary['unread_messages'] ?></strong> mensajes sin leer</span>
+      </div>
     </div>
     <div class="cds-welcome-actions">
       <a class="btn btn-primary" href="<?= $chatUrl ?>">Abrir conversaciones</a>
@@ -57,10 +63,10 @@ $priorityLabels = ['low' => 'Baja', 'normal' => 'Normal', 'high' => 'Alta', 'urg
   </section>
 
   <section class="cds-metrics" aria-label="Resumen personal">
-    <a href="<?= $workUrl ?>" class="cds-metric"><span>📋</span><b><?= (int) $this->summary['tasks_open'] ?></b><small>Tareas activas</small></a>
-    <a href="<?= $workUrl ?>" class="cds-metric <?= $this->summary['tasks_overdue'] ? 'is-alert' : '' ?>"><span>⏰</span><b><?= (int) $this->summary['tasks_overdue'] ?></b><small>Vencidas</small></a>
-    <a href="<?= $chatUrl ?>" class="cds-metric"><span>💬</span><b><?= (int) $this->summary['unread_messages'] ?></b><small>Mensajes nuevos</small></a>
-    <a href="<?= $chatUrl ?>" class="cds-metric"><span>🔔</span><b><?= (int) $this->summary['announcements'] ?></b><small>Comunicados pendientes</small></a>
+    <a href="<?= $workUrl ?>" class="cds-metric"><span>📋</span><b data-cds-count><?= (int) $this->summary['tasks_open'] ?></b><small>Tareas activas</small></a>
+    <a href="<?= $workUrl ?>" class="cds-metric <?= $this->summary['tasks_overdue'] ? 'is-alert' : '' ?>"><span>⏰</span><b data-cds-count><?= (int) $this->summary['tasks_overdue'] ?></b><small>Vencidas</small></a>
+    <a href="<?= $chatUrl ?>" class="cds-metric"><span>💬</span><b data-cds-count><?= (int) $this->summary['unread_messages'] ?></b><small>Mensajes nuevos</small></a>
+    <a href="<?= $chatUrl ?>" class="cds-metric"><span>🔔</span><b data-cds-count><?= (int) $this->summary['announcements'] ?></b><small>Comunicados pendientes</small></a>
   </section>
 
   <nav class="cds-quick-nav" aria-label="Accesos principales">
