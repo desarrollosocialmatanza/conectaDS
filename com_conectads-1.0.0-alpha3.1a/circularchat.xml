@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+  <name>COM_CIRCULARCHAT</name>
+  <author>Equipo DATA - Desarrollo Social La Matanza</author>
+  <creationDate>2026-07</creationDate>
+  <copyright>Copyright (C) 2026</copyright>
+  <license>GNU General Public License version 2 or later</license>
+  <version>1.0.0-alpha3.1a</version>
+  <description>COM_CIRCULARCHAT_XML_DESCRIPTION</description>
+  <namespace path="src">Circular\Component\Circularchat</namespace>
+  <scriptfile>script.php</scriptfile>
+
+  <files folder="site">
+    <folder>src</folder>
+    <folder>tmpl</folder>
+  </files>
+
+  <media destination="com_circularchat" folder="media">
+    <file>joomla.asset.json</file>
+    <folder>css</folder>
+    <folder>js</folder>
+  </media>
+
+  <administration>
+    <menu img="class:comments">COM_CIRCULARCHAT</menu>
+    <submenu>
+      <menu link="option=com_circularchat">COM_CIRCULARCHAT_DASHBOARD</menu>
+      <menu link="option=com_circularchat&amp;view=smartobjects">COM_CIRCULARCHAT_SMARTOBJECTS</menu>
+      <menu link="option=com_circularchat&amp;view=automations">COM_CIRCULARCHAT_AUTOMATIONS</menu>
+      <menu link="option=com_circularchat&amp;view=diagnostics">COM_CIRCULARCHAT_DIAGNOSTICS</menu>
+    </submenu>
+    <files folder="admin">
+      <folder>services</folder>
+      <folder>src</folder>
+      <folder>tmpl</folder>
+      <folder>sql</folder>
+    </files>
+    <languages folder="admin/language">
+      <language tag="es-ES">es-ES/com_circularchat.ini</language>
+      <language tag="es-ES">es-ES/com_circularchat.sys.ini</language>
+    </languages>
+  </administration>
+
+  <config>
+    <fields name="params">
+      <fieldset name="attachments" label="Adjuntos inteligentes">
+        <field name="attachment_max_mb" type="number" default="10" min="1" max="50" label="Tamaño máximo por archivo (MB)" description="Límite aplicado en el servidor. Recomendado: 10 MB." />
+        <field name="attachment_extensions" type="text" default="pdf,doc,docx,xls,xlsx,jpg,jpeg,png" label="Extensiones permitidas" description="Solo se aceptan PDF, documentos Office e imágenes JPG/PNG. Audio y video están bloqueados." />
+      </fieldset>
+    </fields>
+  </config>
+
+  <install>
+    <sql>
+      <file driver="mysql" charset="utf8mb4">sql/install.mysql.utf8.sql</file>
+    </sql>
+  </install>
+  <uninstall>
+    <sql>
+      <file driver="mysql" charset="utf8mb4">sql/uninstall.mysql.utf8.sql</file>
+    </sql>
+  </uninstall>
+</extension>

@@ -1,10 +1,10 @@
-# 1.0.0-alpha3.0 — Workspace Foundation
+# 1.0.0-alpha3.1a — Sprint 3.1.1.a: Header & Base Visual
 
-- Se establece Workspace como vista predeterminada del frontend.
-- Se incorpora MVC independiente para Workspace.
-- Se agregan métricas personales calculadas desde datos reales.
-- Se agregan widgets de tareas prioritarias y conversaciones recientes.
-- Se incorporan accesos principales y placeholders de evolución.
-- Se agrega asset CSS responsive exclusivo para Workspace.
-- Los accesos a Mi Trabajo pueden abrir directamente su pestaña mediante `section=work`.
-- Se conserva compatibilidad interna con `com_circularchat` y `#__circularchat_*`.
+- Nuevo encabezado de aplicación para el Workspace.
+- Identidad ConectaDS y acceso al perfil.
+- Buscador global preparado con atajo Cmd/Ctrl + K.
+- Indicador combinado de mensajes y comunicados.
+- Banner de bienvenida más compacto.
+- Sistema visual propio mediante variables CSS.
+- Mejoras responsive para escritorio, notebook y móvil.
+- Sin cambios de base de datos ni lógica funcional.
